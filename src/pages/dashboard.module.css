@@ -1,0 +1,451 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.SignLog{
+  padding-top: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.login{
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+background: linear-gradient(to right, rgba(128, 0, 128, 0.507), blue);
+
+}
+.allentry{
+  width: 100vw;
+ height: 100%;
+  display: flex;
+ 
+  align-items: center;
+  justify-content: center;
+  
+}
+.list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 50px;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 150px;
+}
+.eye{
+  display: flex;
+
+}
+.CreatedAt{
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+background-color: #eeecec;
+padding: 5px;
+border-radius: 5px;
+margin-top: 10px;
+}
+.singleEntry{
+  width: max-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: max-content;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 20px;
+ 
+}
+/* styles.css */
+.buttonani{
+  margin-top: 30px;
+  position: absolute;
+  
+}
+
+.container2{
+    width: 100%;
+   
+    height: 100%;
+    display: flex;
+    position: relative;
+    top: 0;
+}
+.leftCont{
+width: 50%;
+height: 100%;
+
+}
+.rightCont{
+width: 50%;
+height: 100vh;
+
+}
+.buttons{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+}
+.Staticbtn{
+   width: 50%;
+background: linear-gradient(to right, rgba(128, 0, 128, 0.507), blue);
+padding: 10px 0px;
+border-radius: 12px;
+color: white;
+}
+.Dynamicbtn{
+    width: 50%;
+    background: linear-gradient(to right, rgba(128, 0, 128, 0.619), blue);
+padding: 10px 0px;
+border-radius: 12px;
+color: white;
+}
+.pre{
+  font-size: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    font-family: 'Inter', sans-serif;
+  font-variation-settings: 'wght' 500;
+ 
+
+}
+
+
+/* StaticQRForm.module.css */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  
+  min-height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2d3436;
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  margin-bottom: 20px;
+  transition: border 0.3s ease;
+}
+.imagedesc{
+  margin-top: 10px;
+  font-size: 16px;
+  height: 40px;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: #6c5ce7;
+}
+
+.button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.updateset{
+   width: 100%;
+   
+    height: 100vh;
+    
+}
+.editBtn{
+ display: flex;
+  gap: 0.5rem;           
+  align-items: center;   
+  justify-content: flex-start; 
+  background-color: #921616;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 10px;
+  transition: opacity 0.3s ease,
+              padding 0.3s ease;
+
+
+}
+.qrLink{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+}
+.qrLink {
+  color: blue;
+
+
+}
+.qrLink:hover{
+  text-decoration: underline;
+}
+.editBtn:hover{
+  opacity: 0.8;
+}
+.editBtn:active{
+  padding: 7px 13px;
+}
+
+.button:hover {
+  background: #5a4cd2;
+}
+
+.qrPreview {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.previewText {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #636e72;
+}
+
+.Staticbtn:active{
+    opacity: 0.7;
+}
+.Dynamicbtn{
+    opacity: 0.7;
+}
+.Staticqr{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.dashboard-container {
+  padding: 20px;
+}
+
+.addd {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+    width: 45%;
+   
+  padding: 10px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 
+        background 0.3s ease,
+        padding 0.3s ease,
+        font-size 0.3s ease,
+        opacity 0.3s ease,
+        margin-bottom 0.3s ease,
+        width 0.3s ease;
+}
+.addd:hover{
+  opacity: 0.9;
+}
+.addd:active{
+  
+  
+  width: 44%;
+   
+}
+
+.inputPair {
+    width: 100%;
+  display: flex;
+
+  
+ 
+}
+
+.inputleft,
+.inputright {
+  border: 2px solid rgb(116, 115, 115);
+height: 40px;
+border: none;
+width: 50%;
+padding: 10px;
+border: 2px solid rgb(214, 212, 212);
+margin-bottom: 10px;
+border-radius: 20px;
+padding-left: 25px;
+
+
+}
+.dunamibbtn{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+padding-bottom: 200px;
+}
+.dunamibbtn button {
+    background: linear-gradient(to right, rgba(128, 0, 128, 0.619), blue);
+    padding: 8px 20px;
+    border-radius: 10px;
+    color: white;
+    transition: 
+        background 0.3s ease,
+        padding 0.3s ease,
+        font-size 0.3s ease,
+        opacity 0.3s ease;
+}
+
+/* Hover state */
+.dunamibbtn:hover button {
+    opacity: 0.8;
+}
+
+/* Active state (when button is clicked) */
+.dunamibbtn button:active {
+    background: linear-gradient(to right, blue, rgba(128, 0, 128, 0.619));
+    padding: 7px 19px;
+    font-size: 15px;
+}
+.preview{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.preview ul{
+ background-color: #ffffffcd;
+ padding: 20px;
+ max-width: 100%;
+    word-wrap: break-word;  
+    white-space: normal;   
+    text-align:  center;
+    border-radius: 20px;
+}
+.Addbtn{
+  display: flex;
+  justify-content: space-between;
+}
+.Imagei{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  
+}
+.imageInput{
+  border: 1px solid rgb(131, 128, 128);
+  border-radius: 10px;
+  
+}
+.message{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: blue;
+  margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+ .rightCont{
+  display: none;
+ }
+ .leftCont{
+  width: 100%;
+ }
+ .mobileStatic{
+  display: block;
+ }
+}
+.mobileStatic{
+  display: none;
+ 
+}
+.link{
+  color: blue;
+  font-size: 13px;
+}
+
+/* CSS */
+.buttonani {
+  margin-bottom: 20px;
+  align-items: center;
+  appearance: none;
+  background-color: #FCFCFD;
+  border-radius: 4px;
+  border-width: 0;
+  box-shadow: rgba(45, 35, 66, 0.4) 0 2px 4px,rgba(45, 35, 66, 0.3) 0 7px 13px -3px,#D6D6E7 0 -3px 0 inset;
+  box-sizing: border-box;
+  color: #36395A;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: "JetBrains Mono",monospace;
+  height: 48px;
+  justify-content: center;
+  line-height: 1;
+  list-style: none;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  position: relative;
+  text-align: left;
+  text-decoration: none;
+  transition: box-shadow .15s,transform .15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  will-change: box-shadow,transform;
+  font-size: 18px;
+}
+
+.buttonani:focus {
+  box-shadow: #D6D6E7 0 0 0 1.5px inset, rgba(45, 35, 66, 0.4) 0 2px 4px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+}
+
+.buttonani:hover {
+  box-shadow: rgba(45, 35, 66, 0.4) 0 4px 8px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+  transform: translateY(-2px);
+}
+
+.buttonani:active {
+  box-shadow: #D6D6E7 0 3px 7px inset;
+  transform: translateY(2px);
+}
